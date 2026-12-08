@@ -1,0 +1,5 @@
+POSITIVE CONTROL PASS: Pell-orbit enumeration = independent square test
+POSITIVE CONTROL PASS: n=1, (x,y)=(1,2), norm pair (-1,+1)
+POSITIVE CONTROL PASS: n=12, (x,y)=(17,21), norm pair (+1,+9)
+POSITIVE CONTROL PASS: direct Decimal product = exact norm quotient (120 digits)
+Finite collisions verified: 133

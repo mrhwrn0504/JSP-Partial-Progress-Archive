@@ -1,0 +1,6 @@
+usage: littlewood_round13_audit_gap.py [-h] [--Jmax JMAX] [--hmax HMAX]
+
+options:
+  -h, --help   show this help message and exit
+  --Jmax JMAX
+  --hmax HMAX

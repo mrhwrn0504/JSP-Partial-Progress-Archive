@@ -1,0 +1,16 @@
+PASS: exact rational Pisot embeddings of gamma and eta
+PASS: n=41 witness; Pell recurrence & exact rational root gaps
+PASS: k=4..12 gamma+eta P>(sqrt6/64)800^k
+PASS: exact cross-embedding resonance classification k=4..12
+INFINITE GAP AUDIT (not finite-search extrapolations):
+  Pell n=q_j, sqrt2: gap to 0 = 0 (exact Pell conjugate formula).
+  Pell n=q_j, sqrt3: gap to 0 = UNKNOWN (related sufficient open route).
+  gamma^k+eta^k, sqrt2/sqrt3: both gaps = 0 by nonprincipal contraction.
+  balanced U^r V^s W^t with rounded r,s: both gaps = 0,
+     but no fixed exponential-polynomial representation assumed.
+  gamma Galois-orbit resonance: both gaps = 0 by exact scalar multiple.
+  Therefore zero individual gap is NOT sufficient to make P_k -> 0.
+CONSTRAINTS: quartic coefficients integral; norms=1; Galois order;
+  rational embedding intervals; nearest integers without wrap;
+  finite exact product bound; leading-coefficient cancellation;
+  no fabricated positive infinite gap from finite samples.

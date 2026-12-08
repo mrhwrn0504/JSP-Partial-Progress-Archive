@@ -1,0 +1,12 @@
+INDEPENDENT_K6_VERIFICATION=PASS
+unique k6 lattices: 1337; C++ exact DFS found: 1337; timeouts: 0; not-found: 0
+total DFS nodes: 26125002 maximum per lattice: 224595 node cap: 20000000
+independent stable-index-3 child enumeration: PASS; incidences= 1376 unique_children= 1337
+parent-child incidences: 1376
+L21 {'enumerated': 244, 'searched': 244, 'certified': 244, 'timeouts': 0, 'not_found': 0, 'node_cap_per_lattice': 20000000, 'max_nodes': 224595, 'total_nodes': 25228891, 'length_histogram': {'16': 100, '32': 144}} child-count-histogram= {0: 62, 1: 1, 9: 27}
+L22 {'enumerated': 121, 'searched': 121, 'certified': 121, 'timeouts': 0, 'not_found': 0, 'node_cap_per_lattice': 20000000, 'max_nodes': 829, 'total_nodes': 99503, 'length_histogram': {'16': 121}} child-count-histogram= {4: 40}
+L31 {'enumerated': 243, 'searched': 243, 'certified': 243, 'timeouts': 0, 'not_found': 0, 'node_cap_per_lattice': 20000000, 'max_nodes': 829, 'total_nodes': 198613, 'length_histogram': {'4': 1, '16': 242}} child-count-histogram= {3: 81}
+L32 {'enumerated': 243, 'searched': 243, 'certified': 243, 'timeouts': 0, 'not_found': 0, 'node_cap_per_lattice': 20000000, 'max_nodes': 829, 'total_nodes': 198651, 'length_histogram': {'4': 1, '16': 242}} child-count-histogram= {3: 81}
+L33 {'enumerated': 243, 'searched': 243, 'certified': 243, 'timeouts': 0, 'not_found': 0, 'node_cap_per_lattice': 20000000, 'max_nodes': 829, 'total_nodes': 199114, 'length_histogram': {'8': 3, '16': 240}} child-count-histogram= {3: 81}
+L34 {'enumerated': 243, 'searched': 243, 'certified': 243, 'timeouts': 0, 'not_found': 0, 'node_cap_per_lattice': 20000000, 'max_nodes': 829, 'total_nodes': 200230, 'length_histogram': {'16': 242, '4': 1}} child-count-histogram= {3: 81}
+full certificates: 1337 parent-child records: 1376

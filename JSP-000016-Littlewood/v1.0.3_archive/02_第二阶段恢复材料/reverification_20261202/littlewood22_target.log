@@ -1,0 +1,17 @@
+j=  0 |S_j cap|=  1  nominal(.1,.01)=(0.200000,0.020000)  minW=0.267949192 at (a,b)=(1,0) n_digits=1  P=0.11098819
+j=  1 |S_j cap|=  3  nominal(.1,.01)=(0.350000,0.035000)  minW=0.287187079 at (a,b)=(2,0) n_digits=1  P=0.0985470257
+j=  2 |S_j cap|=  5  nominal(.1,.01)=(0.407143,0.040714)  minW=0.248711306 at (a,b)=(-1,1) n_digits=1  P=0.0874886095
+j=  3 |S_j cap|= 12  nominal(.1,.01)=(0.512027,0.051203)  minW=0.173140978 at (a,b)=(-6,3) n_digits=2  P=0.0615237523
+j=  4 |S_j cap|= 29  nominal(.1,.01)=(0.625777,0.062578)  minW=0.0281662206 at (a,b)=(-1,1) n_digits=2  P=0.00995678225
+j=  5 |S_j cap|= 71  nominal(.1,.01)=(0.737064,0.073706)  minW=0.225329765 at (a,b)=(6,-2) n_digits=2  P=0.079654258
+j=  8 |S_j cap|= 92  nominal(.1,.01)=(0.769272,0.076927)  minW=0.0700454553 at (a,b)=(1,0) n_digits=3  P=0.0247648114
+j= 12 |S_j cap|= 92  nominal(.1,.01)=(0.769272,0.076927)  minW=0.133116415 at (a,b)=(7,-2) n_digits=5  P=0.0470637598
+j= 25 |S_j cap|= 92  nominal(.1,.01)=(0.769272,0.076927)  minW=0.0141792998 at (a,b)=(-3,2) n_digits=10  P=0.00501313952
+j= 50 |S_j cap|= 92  nominal(.1,.01)=(0.769272,0.076927)  minW=0.19965298 at (a,b)=(1,0) n_digits=20  P=0.070587988
+j=100 |S_j cap|= 92  nominal(.1,.01)=(0.769272,0.076927)  minW=0.0547133854 at (a,b)=(1,0) n_digits=39  P=0.0193441029
+j=150 |S_j cap|= 92  nominal(.1,.01)=(0.769272,0.076927)  minW=0.117646604 at (a,b)=(-1,1) n_digits=58  P=0.0415943559
+j=200 |S_j cap|= 92  nominal(.1,.01)=(0.769272,0.076927)  minW=0.0324606502 at (a,b)=(11,-4) n_digits=77  P=0.0114765729
+PASS: primitive fundamental-strip control R(10000)=6078
+PASS: exact Pell bases, T recurrence, norm Q, j=0..200 truncated targets
+PASS: nested full sets j=0..8 (last cardinal=985), n=41 control
+CAUTION: j>8 values are TRUNCATED |b|<=32, not full target masses.

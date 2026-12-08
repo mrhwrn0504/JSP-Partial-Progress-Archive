@@ -1,0 +1,32 @@
+EG Round 8 k=6 rerun audit
+
+Source archive: /mnt/data/files/EG_round43_round4_reproducible.zip
+Extracted source directory: /mnt/data/round8src
+Compiler: g++ (Debian 14.2.0-19) 14.2.0
+
+Commands (run from /mnt/data/round8src):
+  g++ -O2 -std=c++17 k6_cycle_search_detailed.cpp -o k6_cycle_search_detailed
+  ./k6_cycle_search_detailed k6_all_hnfs.txt 20000000 > k6_round8_rebuilt.log 2> k6_round8_rebuilt.stderr
+
+Observed:
+  exit status: 0
+  stderr: processed=1337
+  output lines: 1337
+  per-cell status: all found; no timeout; no not-found-through-64
+
+SHA-256:
+  k6_round8_rebuilt.log
+  8695015b606d7ddae236f0c97f1b0310102cad27e363199dd56277927be76d9e
+
+  k6_round8_per_lattice_rebuilt.csv
+  31fdc28184dfd8dbd4d21f4cdbaf0c831c6c82386865b10150b4f5563e0e0619
+
+Checks:
+  rebuilt raw log == archived k6_all_cpp_search_detailed.log: byte-identical
+  rebuilt raw log == previously supplied k6_round7_rerun.log: byte-identical
+  rebuilt CSV == previously supplied k6_round7_per_lattice_log.csv: byte-identical
+  CSV row count: 1337
+  row-by-row CSV/raw-log consistency: PASS
+
+Scope:
+  This is an exact finite search for the archived 1337 k=6 HNF inputs, with DFS cycle lengths 4, 8, 16, 32, 64 and node cap 20,000,000 per lattice. It is not an arbitrary-depth theorem.

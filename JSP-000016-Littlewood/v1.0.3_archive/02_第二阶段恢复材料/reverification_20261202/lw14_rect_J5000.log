@@ -1,0 +1,8 @@
+threshold 1/4: certified hits 2519, first 12 [3, 4, 5, 8, 9, 11, 12, 14, 15, 16, 17, 19], last 8 [4986, 4988, 4990, 4991, 4993, 4994, 4995, 4996]
+threshold 1/100: certified hits 103, first 12 [40, 42, 99, 141, 240, 270, 313, 320, 328, 367, 453, 469], last 8 [4713, 4729, 4733, 4766, 4769, 4779, 4806, 4910]
+threshold 1/1000: certified hits 15, first 12 [141, 607, 697, 913, 1585, 2144, 2268, 2526, 3457, 3737, 3818, 3873], last 8 [2526, 3457, 3737, 3818, 3873, 4027, 4283, 4544]
+threshold 1/10000: certified hits 3, first 12 [913, 1585, 4027], last 8 [913, 1585, 4027]
+Verified complementary windows: small <1/4: 2497, large >=1/4: 1665
+max J 5000, dyadic bits 6407, rectangles by count [0, 5001, 0, 0, 0]
+Adaptive subdivision: {'count': 500, 'initial_rectangle_counts': [0, 279, 199, 0, 22], 'indices_needing_refinement': 224, 'total_refinement_steps': 224}
+WROTE /mnt/data/six_conjectures_originals/Littlewood/reverification_20261202/littlewood14_certificate.json
