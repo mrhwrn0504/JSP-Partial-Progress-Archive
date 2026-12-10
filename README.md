@@ -1,7 +1,7 @@
-# Partial Progress & Obstruction Archive (Five Open Conjectures)
+# Partial Progress & Obstruction Archive (Six Open Conjectures)
 
 > **重要声明 / Important Notice**  
-> 本仓库仅公开整理以下五个数学猜想在探索过程中取得的**阶段性、局部性研究进展、条件化 Lean 形式化基线、有限计算验证与障碍分析（Partial Progress, Conditional Formalizations & Obstruction Notes）**。  
+> 本仓库仅公开整理以下六个数学猜想在探索过程中取得的**阶段性、局部性研究进展、条件化 Lean 形式化基线、有限计算验证与障碍分析（Partial Progress, Conditional Formalizations & Obstruction Notes）**。  
 > **本项目不构成对任何原猜想的完整证明，也不向 Justin Sun Prize（孙宇晨奖）官方提交正式解题或申领奖项**；开源目的仅在于为数学界与研究者提供可复现的局部数据、已验证的辅助结论以及“已排除路线/死胡同”的参考，避免重复踩坑。
 
 ---
@@ -10,6 +10,7 @@
 
 | 猜想 / Conjecture | Justin Sun Prize 题号 | 当前状态 / Status | 核心局部成果与障碍摘要 / Summary of Partial Results & Obstructions | 目录 / Directory |
 |---|---|---|---|---|
+| **Strong Goldbach conjecture** | **`JSP-000008`** | 未证明（部分研究归档） | 新归档两个 Lean 可独立编译的辅助引理：受限三类奇偶检测恒等式、共同平方约数下的行消失传递。它们不控制固定偶数目标所需的点态有符号相关估计；不声称已证明猜想。 | [`JSP-000008-Strong-Goldbach/`](./JSP-000008-Strong-Goldbach/) |
 | **Twin Prime / Bounded Gaps (`H1`)** | **`JSP-000009`** | 未证明（已归档） | Lean 4 四层条件命题（Layer-1~4，R129/R133/R139/R142）全部本地编译通过；筛法线冻结至 `Q* ≈ 0.9547`。核心缺口：`hLaplace` 数论证明、`Theorem B`（原文丢失）、`P=Q` 桥及突破 `θ = 1/2` 壁垒。 | [`JSP-000009-Twin-Prime-H1/`](./JSP-000009-Twin-Prime-H1/) |
 | **Littlewood 猜想 `(√2, √3)`** | **`JSP-000016`** *(Erdős #495)* | 未证明（已归档） | 完成 Pell 参数化、乘积公式与例外集测度衰减等辅助结果；确认纯动力学路线受阻于零维单点刚性壁垒，直接丢番图路线亦受限于误差项。 | [`JSP-000016-Littlewood/`](./JSP-000016-Littlewood/) |
 | **Sunflower 猜想 `f(4,3)`** | **`JSP-000057`** | 未证明（已归档） | 完成 R1–R5/R7 有限验证脚本与 Spread 反例，并完成第三方预印本 `arXiv:2609.06175`（上界 83）的全文文本核查收口；核心 CNF/`nauty` 代码复现与 §5–§8 Lean 形式化未执行。 | [`JSP-000057-Sunflower/`](./JSP-000057-Sunflower/) |
@@ -20,4 +21,4 @@
 
 ## 目录结构 / Repository Structure
 
-仓库仅保留以下五个猜想目录，每个目录均采用统一结构：`README.md`（速览）+ `docs/`（交接与报告）+ 对应源码/脚本/核心数据（`lean/`、`scripts/`、`src/`、`data/`）。
+仓库现收录以下六个猜想目录。多数目录采用 `README.md` + `docs/` + 对应源码/脚本/数据的结构；JSP-000008 当前包含速览与独立 Lean 辅助引理。
