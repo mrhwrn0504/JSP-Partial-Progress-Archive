@@ -1,27 +1,28 @@
 # JSP-000008 · Strong Goldbach conjecture
 
 - **Justin Sun Prize problem:** `JSP-000008`
-- **Status:** Open; this is partial progress, not a proof of the conjecture or an official prize submission.
+- **Status:** Open; this is partial research, not a proof of the conjecture or an official prize submission.
 
-## What this contribution formalizes
+## Published materials
 
-`lean/StrongGoldbachRecent.lean` is a standalone Lean 4 file using only `Std`. It proves two exact auxiliary statements:
+- `docs/initial-dossier/`: the complete 11-file initial dossier (`00`–`10`) and its SHA-256 manifest.
+- `docs/research/`: the canonical research record `11` and all continuation notes `12`–`18`.
+- `scripts/`: the December 9 Möbius matrix spectrum experiment.
+- `lean/StrongGoldbachRecent.lean`: two standalone Lean auxiliary theorems.
+- `docs/RELEASE_SCOPE.md`: the included files and excluded duplicate/recovery material.
+- `docs/SOURCE_PROJECT.md`: provenance and link for the separate 297-module Lean project.
 
-1. **Three-class parity detector.** If an integer-valued count `j` lies in `{1,2,3}`, the indicator of the `j = 1` class is the alternating-parity detector with the `j = 3` class subtracted.
-2. **Common-square row vanishing.** Any function assumed to vanish on inputs divisible by a nonzero square also vanishes at `N - m*k` when that square divides both `N` and `m`.
+## Lean supplement
 
-These are elementary identities/transfer lemmas that can be reused in parity and Möbius-correlation arguments. The second theorem assumes the square-divisor vanishing property; it does not prove a Möbius cancellation estimate.
+The Lean file uses only `Std` and compiles with Lean 4.36.0. It proves:
 
-## Verification
+1. A three-class parity detector identity on the restricted support `1 ≤ j ≤ 3`.
+2. An abstract common-square row-vanishing lemma.
 
-From this directory, run:
+These are exact auxiliary identities. The second assumes the square-divisor-zero property of its input function; it does not prove a Möbius cancellation estimate.
 
-```text
-lean lean/StrongGoldbachRecent.lean
-```
+## Unresolved point
 
-Checked locally with Lean 4.36.0. The file's `#print axioms` output reports only Lean's standard `propext` dependency for each theorem. There are no user-declared axioms, `sorry`, or `admit`.
+The unrestricted Strong Goldbach conjecture remains open in this work. The central missing step is a pointwise signed-correlation/negative-error estimate for each fixed even target. Average estimates, density-one statements, neighboring-target results, and finite verification do not close that gap.
 
-## Main unresolved gap
-
-The strong Goldbach statement still requires a pointwise argument for every sufficiently large even target. Average or density-one estimates and adjacent-target cancellation do not rule out an isolated exceptional even number. The needed fixed-target signed correlation/negative-error estimate has not been proved here. Thus no unconditional theorem asserting Strong Goldbach is claimed.
+The separate 297-module project is linked, not redistributed, because its upstream repository has no declared license and redistribution permission is unconfirmed.
