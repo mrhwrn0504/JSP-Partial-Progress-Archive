@@ -1,4 +1,0 @@
-j=3 |S_j|=12 eps=1/10 G=96 nominal=0.5120266  U in [0.2770352,0.5120266] uncertain=4784
-j=4 |S_j|=29 eps=1/10 G=96 nominal=0.6257773  U in [0.3195715,0.6257773] uncertain=6672
-j=5 |S_j|=71 eps=1/10 G=96 nominal=0.7370642  U in [0.3480584,0.7370642] uncertain=6764
-PASS: exact rational cell certificates; boundary cells remain uncertain

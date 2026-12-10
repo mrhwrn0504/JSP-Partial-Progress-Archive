@@ -1,7 +1,0 @@
-PASS: finite-window logarithmic count B(200)=93 >= 3
-PASS: 201 finite-window checks, 68 no-carry recurrences
-PASS: 4020 exact nonzero biquadratic norm certificates
-PASS: 197 adjacent + 3480 variable-gap threshold checks
-PASS: power-hit spacing tests (alpha=3/4), hits=0, j<= 200
-EXPECTED NEGATIVE CONTROL FAILURE: FALSE claim rejected at j=8: ||q_j*(sqrt2/2)|| < 1/4
-EXPECTED FALSE 1/4-adjacent strengthening rejected at j=3,4

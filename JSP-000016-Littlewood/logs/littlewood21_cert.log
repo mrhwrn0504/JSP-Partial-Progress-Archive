@@ -1,9 +1,0 @@
-PASS: all n=1..1000000 legal Ostrowski strings and signed two-basis norm identity
-PASS: 693 exact small-error coefficient checks, K=1,2,4,8,16
-PASS: signed coefficients occur, count=999969
-PASS: T-orbit integer identity and 16 high-precision phase checks (110 digits)
-PASS: n=41 -> j=4, a=-1, b=1, Q=-2, defects=(2,-2)
-POSITIVE: P(41)=0.00995678224782801429861448647878; weighted |Q|*error3=0.02816622064793806925060000348153
-CONSTRAINTS: integer isqrt nearest; determinant +/-1; exact Pell norm;
-  legal Ostrowski digits; signed a,b; unique Pell block; exact Q;
-  bounded-K coefficients; T-orbit; norm<=n nearest guarantee.

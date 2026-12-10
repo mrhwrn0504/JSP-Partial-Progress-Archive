@@ -18,7 +18,6 @@
 
 ---
 
-## 全局索引 / Repository Overview
+## 目录结构 / Repository Structure
 
-- [`OVERVIEW_SUCCESS_AND_FAILURE.md`](./OVERVIEW_SUCCESS_AND_FAILURE.md) — 各猜想成功路线、失败路线与核心缺口总览
-- 每个猜想目录均采用统一结构：`README.md`（速览）+ `docs/`（交接与报告）+ `lean/` / `scripts/` / `src/` / `data/` / `logs/`（去重后的源码与核验记录）。
+仓库仅保留以下五个猜想目录，每个目录均采用统一结构：`README.md`（速览）+ `docs/`（交接与报告）+ 对应源码/脚本/核心数据（`lean/`、`scripts/`、`src/`、`data/`）。
