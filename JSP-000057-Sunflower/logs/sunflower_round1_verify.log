@@ -1,0 +1,9 @@
+P10: 10 members; 45 intersecting pairs; 120 triples; 0 sunflowers
+E6: 6 edges; 20 triples; 0 sunflowers
+E6 x E6: 36 sets; 7140 triples; 0 sunflowers
+P10 blow-up t=1: set_size=3, family_size=10
+P10 blow-up t=2: set_size=9, family_size=10000
+P10 blow-up t=3: set_size=27, family_size=10000000000000
+P10 blow-up t=4: set_size=81, family_size=10000000000000000000000000000000000000000
+All finite checks passed. The infinite induction is mathematical, not computational.
+elapsed=0:01.31 exit=0

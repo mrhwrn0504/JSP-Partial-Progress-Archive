@@ -1,0 +1,146 @@
+TwinPrimeLaplace_Layer2_R133_local.lean:48:4: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+TwinPrimeLaplace_Layer2_R133_local.lean:49:30: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+TwinPrimeLaplace_Layer2_R133_local.lean:49:30: warning: Unused tactic linter: `positivity` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TwinPrimeLaplace_Layer2_R133_local.lean:161:0: warning: automatically included section variable(s) unused in theorem `TwinPrimeLaplace.expMonomial_integral_eq`:
+  [IsFiniteMeasure P]
+  [IsFiniteMeasure Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsFiniteMeasure P] [IsFiniteMeasure Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+TwinPrimeLaplace_Layer2_R133_local.lean:226:0: warning: automatically included section variable(s) unused in theorem `TwinPrimeLaplace.integral_coe_expMonomial_eq`:
+  [IsFiniteMeasure P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsFiniteMeasure P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+TwinPrimeLaplace_Layer2_R133_local.lean:233:0: warning: automatically included section variable(s) unused in theorem `TwinPrimeLaplace.integral_coe_expMonomial_eq_Q`:
+  [IsFiniteMeasure Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsFiniteMeasure Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+TwinPrimeLaplace_Layer2_R133_local.lean:263:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+TwinPrimeLaplace_Layer2_R133_local.lean:264:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+TwinPrimeLaplace_Layer2_R133_local.lean:265:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+TwinPrimeLaplace_Layer2_R133_local.lean:308:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+TwinPrimeLaplace_Layer2_R133_local.lean:309:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+TwinPrimeLaplace_Layer2_R133_local.lean:326:44: warning: Try `simp at hEq` instead of `simpa using hEq`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+TwinPrimeLaplace_Layer2_R133_local.lean:410:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+TwinPrimeLaplace_Layer2_R133_local.lean:449:2: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+TwinPrimeLaplace_Layer2_R133_local.lean:523:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+TwinPrimeLaplace_Layer2_R133_local.lean:557:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+TwinPrimeLaplace_Layer2_R133_local.lean:558:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+TwinPrimeLaplace_Layer2_R133_local.lean:572:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+TwinPrimeLaplace_Layer2_R133_local.lean:586:4: warning: Unused tactic linter: `change
+  ∫ x, (((s.sum (fun a => c a • expMonomialBCF n (k a)) : E n →ᵇ ℂ) : E n → ℂ) x) ∂P = _` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TwinPrimeLaplace_Layer2_R133_local.lean:600:4: warning: Unused tactic linter: `change
+  ∫ x, (((s.sum (fun a => c a • expMonomialBCF n (k a)) : E n →ᵇ ℂ) : E n → ℂ) x) ∂Q = _` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+TwinPrimeLaplace_Layer2_R133_local.lean:787:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+TwinPrimeLaplace_Layer2_R133_local.lean:846:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+TwinPrimeLaplace_Layer2_R133_local.lean:847:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+EXIT:0

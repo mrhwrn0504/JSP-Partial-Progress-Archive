@@ -1,0 +1,62 @@
+theorem sum_cappedDyadicIntensity (ζ : ℝ) :
+    Measure.sum (fun k : ℤ => (cappedDyadicIntensity ζ k : Measure ℝ)) =
+      (volume.restrict (Set.Ioc (0 : ℝ) ζ)).withDensity
+        (fun u : ℝ => ENNReal.ofReal (1 / u)) := by
+  change Measure.sum (fun k : ℤ =>
+    ((volume.restrict (Set.Ioc (0 : ℝ) ζ)).withDensity
+      (fun u : ℝ => ENNReal.ofReal (1 / u))).restrict
+      (Set.Ioc ((2 : ℝ) ^ k) ((2 : ℝ) ^ (k + 1)))) = _
+  rw [← Measure.restrict_iUnion dyadic_bands_disjoint (fun _ => measurableSet_Ioc),
+    iUnion_dyadic_bands, restrict_withDensity measurableSet_Ioi,
+    Measure.restrict_restrict measurableSet_Ioi,
+    Set.inter_eq_right.mpr (fun _ hu => hu.1)]
+
+theorem lintegral_fragment_sum (ζ : ℝ) (h : ℝ → ℝ≥0∞) (hh : Measurable h) :
+    (∫⁻ ω, ∫⁻ u, h u ∂(Measure.sum (fun k : ℤ => (ω k : Measure ℝ)))
+      ∂(Measure.infinitePi (fun k : ℤ =>
+        finitePoissonLaw (cappedDyadicIntensity ζ k)))) =
+      ∫⁻ u in Set.Ioc (0 : ℝ) ζ, h u ∂volume := by
+  let : ∀ k : ℤ, IsProbabilityMeasure (finitePoissonLaw (cappedDyadicIntensity ζ k)) :=
+    fun k => finitePoissonLaw_isProbabilityMeasure _
+  have hm : Measurable (fun c : FiniteMeasure ℝ => ∫⁻ u, h u ∂(c : Measure ℝ)) :=
+    (Measure.measurable_lintegral hh).comp measurable_subtype_coe
+  simp_rw [lintegral_sum_measure]
+  rw [lintegral_tsum (f := fun k : ℤ => fun ω : ℤ → FiniteMeasure ℝ =>
+    ∫⁻ u, h u ∂(ω k : Measure ℝ))
+    (fun k => (hm.comp (measurable_pi_apply k)).aemeasurable)]
+  have he (k : ℤ) := (measurePreserving_eval_infinitePi
+      (fun j : ℤ => finitePoissonLaw (cappedDyadicIntensity ζ j)) k).lintegral_comp hm
+  simp_rw [he, lintegral_weighted_finitePoissonLaw _ h hh]
+  rw [← lintegral_sum_measure, sum_cappedDyadicIntensity,
+    lintegral_withDensity_eq_lintegral_mul _
+      (f := fun u : ℝ => ENNReal.ofReal (1 / u))
+      (g := fun u : ℝ => ENNReal.ofReal u * h u) (by fun_prop) (by fun_prop)]
+  apply lintegral_congr_ae
+  filter_upwards [ae_restrict_mem measurableSet_Ioc] with u hu
+  have hu0 : 0 < u := hu.1
+  change ENNReal.ofReal (1 / u) * (ENNReal.ofReal u * h u) = h u
+  rw [← mul_assoc, ← ENNReal.ofReal_mul (le_of_lt (one_div_pos.mpr hu0)),
+    one_div_mul_cancel hu0.ne', ENNReal.ofReal_one, one_mul]
+
+theorem ae_isFiniteMeasure_fragment_sum (ζ : ℝ) :
+    ∀ᵐ ω ∂(Measure.infinitePi (fun k : ℤ =>
+      finitePoissonLaw (cappedDyadicIntensity ζ k))),
+      IsFiniteMeasure (Measure.sum (fun k : ℤ => (ω k : Measure ℝ))) := by
+  have hm : Measurable (fun ω : ℤ → FiniteMeasure ℝ =>
+      (Measure.sum (fun k : ℤ => (ω k : Measure ℝ))) Set.univ) :=
+    (Measure.measurable_coe MeasurableSet.univ).comp measurable_fragment_sum
+  have he := lintegral_fragment_sum ζ (fun _ => 1) measurable_const
+  simp only [lintegral_one, Measure.restrict_apply_univ, Real.volume_Ioc, sub_zero] at he
+  filter_upwards [ae_lt_top hm (by rw [he]; exact ENNReal.ofReal_ne_top)] with ω hω
+  exact ⟨hω⟩
+
+theorem fragmentLaw_isProbabilityMeasure (ζ : ℝ) : IsProbabilityMeasure (fragmentLaw ζ) := by
+  let : ∀ k : ℤ, IsProbabilityMeasure (finitePoissonLaw (cappedDyadicIntensity ζ k)) :=
+    fun k => finitePoissonLaw_isProbabilityMeasure _
+  unfold fragmentLaw
+  infer_instance
+
+theorem exp_neg_ennreal_sum {ι : Type*} (s : Finset ι) (f : ι → ℝ≥0∞) :
+    EReal.exp (-((∑ i ∈ s, f i : ℝ≥0∞) : EReal)) =
+      ∏ i ∈ s, EReal.exp (-((f i : ℝ≥0∞) : EReal)) := by
+  classical
